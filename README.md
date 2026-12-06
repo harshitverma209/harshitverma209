@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Harshit Verma
 
-**Software Engineer 3 @ Tide | Flutter • Dart • Python • AI and Open Source Enthusiast**
+**Software Engineer 4 @ Tide | Flutter • Dart • Python • AI and Open Source Enthusiast**
 
 ---
 
